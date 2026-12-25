@@ -23,6 +23,8 @@
         @fonts
 
         @vite(['resources/css/app.css', 'resources/js/app.js'])
+
+        <x-analytics />
     </head>
     <body class="font-display bg-surface text-zinc-300 antialiased selection:bg-emerald-300 selection:text-black">
         <a

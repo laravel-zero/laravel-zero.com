@@ -12,6 +12,8 @@
 
         @vite(['resources/css/app.css', 'resources/js/app.js'])
 
+        <x-analytics />
+
         <style>
             .font-sans-app { font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif; }
             .font-serif-app { font-family: 'Instrument Serif', ui-serif, Georgia, serif; }

@@ -11,6 +11,8 @@
 
         @vite(['resources/css/app.css', 'resources/js/app.js'])
 
+        <x-analytics />
+
         <style>
             .font-display { font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif; }
             .font-code { font-family: 'JetBrains Mono', ui-monospace, monospace; }
